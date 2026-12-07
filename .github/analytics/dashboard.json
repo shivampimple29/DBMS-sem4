@@ -1,23 +1,15 @@
 {
   "repository": "shivampimple29/DBMS-sem4",
   "defaultBranch": "main",
-  "updatedAtUTC": "2026-12-06T10:47:25.266805+00:00",
-  "updatedAtIST": "2026-12-06 16:17:25 IST",
+  "updatedAtUTC": "2026-12-07T08:09:32.580247+00:00",
+  "updatedAtIST": "2026-12-07 13:39:32 IST",
   "trafficStatus": "success",
   "trafficMetrics": {
     "availableDaysCount": 5,
     "isWindowComplete": true,
-    "windowStartDate": "2026-12-01",
-    "windowEndDate": "2026-12-05",
+    "windowStartDate": "2026-12-02",
+    "windowEndDate": "2026-12-06",
     "last5DaysRecords": [
-      {
-        "date": "2026-12-01",
-        "clones": 25,
-        "uniqueCloners": 15,
-        "views": 0,
-        "uniqueVisitors": 0,
-        "status": "Recorded"
-      },
       {
         "date": "2026-12-02",
         "clones": 24,
@@ -49,33 +41,41 @@
         "views": 0,
         "uniqueVisitors": 0,
         "status": "Recorded"
+      },
+      {
+        "date": "2026-12-06",
+        "clones": 28,
+        "uniqueCloners": 14,
+        "views": 0,
+        "uniqueVisitors": 0,
+        "status": "Recorded"
       }
     ],
-    "last5DaysTotalClones": 85,
+    "last5DaysTotalClones": 88,
     "last5DaysTotalViews": 0,
-    "last5DaysSumUniqueCloners": 52,
+    "last5DaysSumUniqueCloners": 51,
     "last5DaysSumUniqueVisitors": 0,
-    "last5DaysAvgUniqueClonersPerDay": 10.4,
+    "last5DaysAvgUniqueClonersPerDay": 10.2,
     "last5DaysAvgUniqueVisitorsPerDay": 0.0,
     "previous5DaysDates": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
-    "previous5DaysTotalClones": 123,
+    "previous5DaysTotalClones": 107,
     "previous5DaysTotalViews": 0,
-    "cloneDifference": -38,
+    "cloneDifference": -19,
     "viewDifference": 0,
-    "cloneGrowthPercent": -30.9,
+    "cloneGrowthPercent": -17.8,
     "viewGrowthPercent": null,
-    "recordedCumulativeClones": 910,
+    "recordedCumulativeClones": 938,
     "recordedCumulativeViews": 13,
-    "recordedCumulativeUniqueCloners": 488,
+    "recordedCumulativeUniqueCloners": 502,
     "recordedCumulativeUniqueVisitors": 5,
     "collectionStartedAt": "2026-10-24T07:41:11.897972+00:00",
-    "lastSuccessfulUpdate": "2026-12-06T10:47:25.266805+00:00"
+    "lastSuccessfulUpdate": "2026-12-07T08:09:32.580247+00:00"
   },
   "forksCount": 0,
   "supporters": [
